@@ -15,7 +15,7 @@ class SignUpPage extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Logo (gambar, bukan tulisan)
+              // Logo\ dari ss an
               Image.asset(
                 "assets/logo2.png",
                 height: 80,
@@ -32,7 +32,7 @@ class SignUpPage extends StatelessWidget {
               ),
               const SizedBox(height: 20),
 
-              // Input Email
+              // input buat email
               TextField(
                 decoration: InputDecoration(
                   hintText: "Email",
@@ -45,7 +45,7 @@ class SignUpPage extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Input Password
+              //  input buat Password
               TextField(
                 obscureText: true,
                 decoration: InputDecoration(
@@ -59,7 +59,7 @@ class SignUpPage extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Input Confirm Password
+              // input buat konfirmasi password
               TextField(
                 obscureText: true,
                 decoration: InputDecoration(
@@ -73,7 +73,7 @@ class SignUpPage extends StatelessWidget {
               ),
               const SizedBox(height: 24),
 
-              // Tombol Sign Up
+              // tombol buat sign
               SizedBox(
                 width: double.infinity,
                 height: 48,
@@ -91,16 +91,14 @@ class SignUpPage extends StatelessWidget {
                   ),
                 ),
               ),
-              const SizedBox(height: 24),
 
-              // Divider teks
-              const Text(
+              const SizedBox(height: 24),              const Text(
                 "- Or sign up with -",
                 style: TextStyle(color: Colors.grey),
               ),
               const SizedBox(height: 16),
 
-              // Tombol Sosial Media
+              // ini icon aplikasi
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -113,7 +111,7 @@ class SignUpPage extends StatelessWidget {
               ),
               const SizedBox(height: 24),
 
-              // Footer Sign up / Log in
+              // fotter login atau sign ya
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -148,7 +146,7 @@ class SignUpPage extends StatelessWidget {
     );
   }
 
-  // Widget Social Button
+  // method biar si icon atau tombol nya bisa di panggil berkali kali, lalu pake ststic biar bsia langsung di panggil lewat nama class
   static Widget socialButton(IconData icon, Color color) {
     return Container(
       width: 50,

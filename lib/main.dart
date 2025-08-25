@@ -19,7 +19,7 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.blue,
         visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
-      // SplashScreen tampil dulu saat app dibuka
+      // biar splash scrren tampil dulu sebelum ke halaman login atau sign
       home: const SplashScreen(),
       routes: {
         '/login': (context) => const LoginPage(),

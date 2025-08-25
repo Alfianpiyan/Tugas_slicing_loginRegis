@@ -15,7 +15,7 @@ class LoginPage extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Logo (gambar, bukan tulisan)
+              // Logo dari ss an
               Image.asset(
                 "assets/logo2.png",
                 height: 80,
@@ -32,7 +32,7 @@ class LoginPage extends StatelessWidget {
               ),
               const SizedBox(height: 20),
 
-              // Input Email
+              // input buat email
               TextField(
                 decoration: InputDecoration(
                   hintText: "Email",
@@ -45,7 +45,7 @@ class LoginPage extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Input Password
+              // input buat password
               TextField(
                 obscureText: true,
                 decoration: InputDecoration(
@@ -59,7 +59,7 @@ class LoginPage extends StatelessWidget {
               ),
               const SizedBox(height: 24),
 
-              // Tombol Login
+              // tombol buat login
               SizedBox(
                 width: double.infinity,
                 height: 48,
@@ -79,14 +79,13 @@ class LoginPage extends StatelessWidget {
               ),
               const SizedBox(height: 24),
 
-              // Divider teks
               const Text(
                 "- Or log in with -",
                 style: TextStyle(color: Colors.grey),
               ),
               const SizedBox(height: 16),
 
-              // Tombol Sosial Media
+              // icon aplikasi
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -99,7 +98,7 @@ class LoginPage extends StatelessWidget {
               ),
               const SizedBox(height: 24),
 
-              // Footer Login / Sign up
+              // footer bagian login atau sign ya
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -134,7 +133,7 @@ class LoginPage extends StatelessWidget {
     );
   }
 
-  // Widget Social Button
+  // method biar si icon atau tombol nya bisa di panggil berkali kali, lalu pake ststic biar bsia langsung di panggil lewat nama class
   static Widget socialButton(IconData icon, Color color) {
     return Container(
       width: 50,
